@@ -1,2 +1,4 @@
 scikit-learn==1.4.2
 --find-links https://download.pytorch.org/whl/torch_stable.html
+pandas==2.2.2
+matplotlib==3.9.0
