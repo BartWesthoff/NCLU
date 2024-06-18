@@ -1,0 +1,142 @@
+{
+    "0": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.4789547224839528,
+        "rmse_mape": 0.4790700510164668,
+        "product_id": 0
+    },
+    "1": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.7941269874572754,
+        "rmse_mape": 0.7956766117992989,
+        "product_id": 1
+    },
+    "2": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.8022812207539877,
+        "rmse_mape": 0.8105269646739522,
+        "product_id": 2
+    },
+    "3": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.7384960850079855,
+        "rmse_mape": 0.7431890439630001,
+        "product_id": 3
+    },
+    "4": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.6120320757230123,
+        "rmse_mape": 0.6173891516424846,
+        "product_id": 4
+    },
+    "5": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.44880468646685284,
+        "rmse_mape": 0.44948363164799193,
+        "product_id": 5
+    },
+    "6": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.4503169258435567,
+        "rmse_mape": 0.4512248430053495,
+        "product_id": 6
+    },
+    "7": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.48063333829243976,
+        "rmse_mape": 0.48063762853190767,
+        "product_id": 7
+    },
+    "8": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.7155348658561707,
+        "rmse_mape": 0.7162744373061631,
+        "product_id": 8
+    },
+    "9": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 32,
+        "mean_mape": 0.6423470377922058,
+        "rmse_mape": 0.647495665992834,
+        "product_id": 9
+    },
+    "10": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "mean_mape": 0.4822951058546702,
+        "rmse_mape": 0.4824651714443565,
+        "product_id": 0
+    },
+    "11": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "mean_mape": 0.6916273236274719,
+        "rmse_mape": 0.6947520512445143,
+        "product_id": 1
+    },
+    "12": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "mean_mape": 0.8075368205706278,
+        "rmse_mape": 0.813724666313782,
+        "product_id": 2
+    },
+    "13": {
+        "num_epochs": 100,
+        "hidden_size": 50,
+        "num_layers": 1,
+        "learning_rate": 0.01,
+        "batch_size": 64,
+        "mean_mape": 0.7758698463439941,
+        "rmse_mape": 0.778864010692121,
+        "product_id": 3
+    }
+}
