@@ -1,9 +1,0 @@
-{
-    "num_epochs": 100,
-    "hidden_size": 50,
-    "num_layers": 1,
-    "learning_rate": 0.01,
-    "batch_size": 32,
-    "mean_mape": 0.8035278916358948,
-    "rmse_mape": 0.8120480131657273
-}
