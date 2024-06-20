@@ -1,16 +1,14 @@
 import numpy as np
-from numpy import load
 import pandas as pd
 from sklearn.metrics import mean_absolute_percentage_error
+import torch
 from sklearn.preprocessing import MinMaxScaler
 from model import LSTM
-import torch
-
 df = pd.read_csv("test_example.csv")
-model = torch.load("model.pth")  # load your model here
-window_size = 20 # please fill in your own choice: this is the length of history you have to decide
+ # load model.pth state dict
+model = torch.load("model deliver.pth")
+window_size = 20  # please fill in your own choice: this is the length of history you have to decide
 sc = MinMaxScaler()
-
 # split the data set by the combination of `store` and `product``
 gb = df.groupby(["store", "product"])
 groups = {x: gb.get_group(x) for x in gb.groups}
@@ -42,12 +40,3 @@ for key, data in groups.items():
 
 # save the performance metrics to file
 np.savez("score.npz", scores=scores)
-
-data = np.load('score.npz', allow_pickle=True)
-lst = data.files
-
-for item in lst:
-    print(item)
-    print(data[item])
-
-print(np.mean(mape_score))
