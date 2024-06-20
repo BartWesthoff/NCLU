@@ -118,7 +118,7 @@ def train_model(trainX, trainY, valX, valY):
                 f'Validation Loss: {total_val_loss / len(val_loader):.4f}')
     model.eval()
 
-    torch.save(model, 'model.pth2')
+    torch.save(model, 'model.pth')
     
 def main():
     df = pd.read_csv("train.csv")
