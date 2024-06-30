@@ -6,7 +6,7 @@ from sklearn.preprocessing import MinMaxScaler
 from model import LSTM
 df = pd.read_csv("test_example.csv")
  # load model.pth state dict
-model = torch.load("model deliver.pth")
+model = torch.load("model.pth")
 window_size = 20  # please fill in your own choice: this is the length of history you have to decide
 sc = MinMaxScaler()
 # split the data set by the combination of `store` and `product``
@@ -40,3 +40,17 @@ for key, data in groups.items():
 
 # save the performance metrics to file
 np.savez("score.npz", scores=scores)
+
+mean_mapes = []
+for key, value in scores.items():
+    mean_mapes.append(np.mean(value))
+
+data = np.load("score.npz", allow_pickle=True)
+
+lst = data.files
+for item in lst:
+    print(item)
+    print(data[item])
+    
+print("\n Average mape score:", np.mean(mape_score))
+print(np.mean(mean_mapes)*100)
