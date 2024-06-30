@@ -1,11 +1,7 @@
 import numpy as np
-import matplotlib.pyplot as plt
 import pandas as pd
 import torch
-import torch.nn as nn
-from sklearn.preprocessing import MinMaxScaler       
-import matplotlib.pyplot as plt
-import torch                                        
+from sklearn.preprocessing import MinMaxScaler                             
 import torch.optim as optim
 import torch.utils.data as data_util
 from model import LSTM # model.py
@@ -72,14 +68,14 @@ class MAPELoss(torch.nn.Module):
         return torch.mean(ape) * 100
 
 def train_model(trainX, trainY, valX, valY):
-    num_epochs = 200
-    learning_rate = 0.001
+    num_epochs = 100
+    learning_rate = 0.1
     input_size = 1
-    hidden_size = 70
-    num_layers = 1
+    hidden_size = 40
+    num_layers = 3
     predict_steps = 5
     loss_fn = MAPELoss()
-    batch_size = 16
+    batch_size = 64
     step_size = 500
     gamma = 0.5
 
@@ -123,7 +119,7 @@ def train_model(trainX, trainY, valX, valY):
 def main():
     df = pd.read_csv("train.csv")
     df_grouped = preprocess_dataframe(df)
-    product_id = 5
+    product_id = 6
     data = df_grouped[df_grouped['product'] == product_id]['number_sold']
     training_set = data.values
     # set every value in a 1d list
@@ -134,6 +130,6 @@ def main():
     predict_steps = 5
     trainX, trainY, valX, valY, sc = create_points(training_set, seq_length, predict_steps)
     train_model(trainX, trainY, valX, valY)
-    
-main()
 
+if __name__ == '__main__':
+    main()
